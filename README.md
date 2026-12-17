@@ -572,6 +572,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0200-number-of-islands) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0463-island-perimeter](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0463-island-perimeter) |
+| [0530-minimum-absolute-difference-in-bst](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0547-number-of-provinces](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0841-keys-and-rooms) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -586,6 +587,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0322-coin-change) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0463-island-perimeter](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0463-island-perimeter) |
+| [0530-minimum-absolute-difference-in-bst](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0547-number-of-provinces](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0841-keys-and-rooms) |
 ## Union-Find
@@ -684,6 +686,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0144-binary-tree-preorder-traversal) |
+| [0530-minimum-absolute-difference-in-bst](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
@@ -694,6 +697,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0144-binary-tree-preorder-traversal) |
+| [0530-minimum-absolute-difference-in-bst](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Knapsack Problem
 |  |
@@ -777,4 +781,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1668-maximum-repeating-substring](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/1668-maximum-repeating-substring) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0530-minimum-absolute-difference-in-bst](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0530-minimum-absolute-difference-in-bst) |
 <!---LeetCode Topics End-->
