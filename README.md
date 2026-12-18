@@ -242,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0322-coin-change) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0338-counting-bits](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0338-counting-bits) |
+| [0357-count-numbers-with-unique-digits](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0357-count-numbers-with-unique-digits) |
 | [0392-is-subsequence](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0392-is-subsequence) |
 | [0486-predict-the-winner](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0486-predict-the-winner) |
 | [0494-target-sum](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0494-target-sum) |
@@ -369,6 +370,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0223-rectangle-area](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0223-rectangle-area) |
 | [0258-add-digits](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0268-missing-number) |
+| [0357-count-numbers-with-unique-digits](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0357-count-numbers-with-unique-digits) |
 | [0486-predict-the-winner](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0628-maximum-product-of-three-numbers) |
@@ -490,6 +492,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0131-palindrome-partitioning) |
+| [0357-count-numbers-with-unique-digits](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0357-count-numbers-with-unique-digits) |
 | [0491-non-decreasing-subsequences](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0491-non-decreasing-subsequences) |
 | [0494-target-sum](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0494-target-sum) |
 ## Memoization
