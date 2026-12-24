@@ -381,6 +381,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0319-bulb-switcher) |
+| [0342-power-of-four](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0342-power-of-four) |
 | [0357-count-numbers-with-unique-digits](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0357-count-numbers-with-unique-digits) |
 | [0486-predict-the-winner](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0509-fibonacci-number) |
@@ -417,6 +418,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0287-find-the-duplicate-number) |
 | [0318-maximum-product-of-word-lengths](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0318-maximum-product-of-word-lengths) |
 | [0338-counting-bits](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0338-counting-bits) |
+| [0342-power-of-four](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0342-power-of-four) |
 | [0491-non-decreasing-subsequences](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0491-non-decreasing-subsequences) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3950-exactly-one-consecutive-set-bits-pair](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/3950-exactly-one-consecutive-set-bits-pair) |
@@ -529,6 +531,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0060-permutation-sequence) |
 | [0143-reorder-list](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0143-reorder-list) |
+| [0342-power-of-four](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0342-power-of-four) |
 | [0394-decode-string](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0394-decode-string) |
 | [0486-predict-the-winner](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0509-fibonacci-number) |
