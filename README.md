@@ -145,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3731-find-missing-elements](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3838-weighted-word-mapping](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/3838-weighted-word-mapping) |
+| [3842-toggle-light-bulbs](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/3903-smallest-stable-index-i) |
@@ -191,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3483-unique-3-digit-even-numbers](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/3483-unique-3-digit-even-numbers) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
@@ -224,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -589,6 +592,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/3498-reverse-degree-of-a-string) |
 | [3838-weighted-word-mapping](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/3838-weighted-word-mapping) |
+| [3842-toggle-light-bulbs](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/3894-traffic-signal-color) |
 ## Depth-First Search
 |  |
