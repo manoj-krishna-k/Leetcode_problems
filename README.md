@@ -815,10 +815,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0933-number-of-recent-calls](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0933-number-of-recent-calls) |
 | [1352-product-of-the-last-k-numbers](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/1352-product-of-the-last-k-numbers) |
 ## Data Stream
 |  |
 | ------- |
+| [0933-number-of-recent-calls](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0933-number-of-recent-calls) |
 | [1352-product-of-the-last-k-numbers](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/1352-product-of-the-last-k-numbers) |
 ## Combinatorics
 |  |
@@ -845,4 +847,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0319-bulb-switcher) |
+## Queue
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/manoj-krishna-k/Leetcode_problems/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
